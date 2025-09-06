@@ -35,7 +35,7 @@ public class User {
     @Column(name = "last_name")
     private String lastName;
     
-    @Column(name = "role", nullable = false)
+    @Column(name = "role_number", nullable = false)
     private String role;
 
     @Column(name = "created_at", nullable = false, updatable = false)
